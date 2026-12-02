@@ -38,3 +38,4 @@ npm test
 - Se valida que el título no esté vacío y que los estados pertenezcan a los permitidos.
 - `sort()` se aplica sobre una copia para conservar el arreglo original.
 # Analizador-de-datos-clase-MARTES
+# Analizador-de-datos-clase-MARTES
